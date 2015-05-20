@@ -9,6 +9,7 @@ As more branches are added it is necessary to reduce the previous branch gain an
 ![gain reducer](https://cloud.githubusercontent.com/assets/11963116/7724889/6b0b1772-feed-11e4-8fac-16df679e5632.png)
 
 The tree reset module 
+![tree reset](https://cloud.githubusercontent.com/assets/11963116/7725279/fef9a3ec-fef0-11e4-8e9b-9d5e93a70d03.png)
 
 
 ![delay](https://cloud.githubusercontent.com/assets/11963116/7724886/6b020786-feed-11e4-948d-7d4f8fbeadc2.png)
