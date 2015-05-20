@@ -9,3 +9,5 @@ The user may select which trees will produce sound and may set the growth rate a
 The tree module display is for information only and shows the output level, pan setting, whether the filter is on or off and related cutoff and resonance values. Tree end and new growth indicators light as appropriate.
 
 ![trees](https://cloud.githubusercontent.com/assets/11963116/7724894/6b1c2d8c-feed-11e4-89f7-c920425bb195.png)
+
+ArborAudio will cycle indefinitely but may be silenced by hitting Reset All.
