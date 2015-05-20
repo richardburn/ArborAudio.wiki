@@ -10,6 +10,6 @@ Andy Farnell (2010) provides inspiration on designing sound using pure data and 
 
 Bibliography:
 
-Bregman, A. S. (1990). _Auditory Scene Analysis: The Perceptual Organization of Sound_. Massachusettes: The MIT Press.
+Bregman, A. S. (1990). _Auditory Scene Analysis: The Perceptual Organization of Sound_. Massachusetts: The MIT Press.
 
-Farnell, A. (2010). _Designing Sound_. Massachusettes: The MIT Press.
+Farnell, A. (2010). _Designing Sound_. Massachusetts: The MIT Press.
