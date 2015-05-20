@@ -28,7 +28,7 @@ The panner sub-patcher places the tree in a random position within the stereo fi
 
 ![panner](https://cloud.githubusercontent.com/assets/11963116/7724890/6b0d7710-feed-11e4-8241-f91556285e6c.png)
 
-The filter sub-patcher has a 50% chance of being routed into circuit and uses the SVF object to apply a low pass filter, with cutoff and resonance being generated in a random manner. 
+The filter sub-patcher has a 50% chance of being routed into circuit and uses the SVF object to apply a low pass filter, with cutoff and resonance being generated in a random manner. The purpose of this filter is to reduce the high frequency content of the signal, while also reducing the output gain.  This gives the illusion of the sound being further from the listener and when combined with the panner, aims to place the tree in its own unique space.
 
 ![filter](https://cloud.githubusercontent.com/assets/11963116/7724887/6b09e06e-feed-11e4-91a2-f9d5589e0c8e.png)
 
