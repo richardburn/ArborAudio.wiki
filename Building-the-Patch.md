@@ -16,7 +16,8 @@ The three modules described above are incorporated into the tree module. The num
 
 ![tree structure](https://cloud.githubusercontent.com/assets/11963116/7724892/6b1707d0-feed-11e4-9f4d-add0e1d99525.png)
 
-The main patcher connections are shown below
+The main patcher connections are shown below:
+
 ![overview in edit](https://cloud.githubusercontent.com/assets/11963116/7724891/6b0d8f2a-feed-11e4-9569-1c4927224d35.png)
 
 A random delay between tree start times, would introduce some interest and help listeners distinguish between separate tree objects. 
