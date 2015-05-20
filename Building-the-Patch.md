@@ -12,15 +12,29 @@ The tree reset module takes the dying trees frequency and reduces it to a lower 
  
 ![tree reset](https://cloud.githubusercontent.com/assets/11963116/7725279/fef9a3ec-fef0-11e4-8e9b-9d5e93a70d03.png)
 
-The three modules described above are incorporated into the tree module. The number of iterations is not critical, however, the eight branches seemed to give a pleasing result.
+The three modules described above are incorporated into the tree module. The number of iterations is not critical, however, eight branches seemed to give a pleasing result. The self contained tree module could then be incorporated into the larger structure that would deal with audio processing.
 
 ![tree structure](https://cloud.githubusercontent.com/assets/11963116/7724892/6b1707d0-feed-11e4-9f4d-add0e1d99525.png)
+
+A random delay between tree start times, would introduce some interest and help listeners distinguish between separate tree objects and is implemented in the tree gap sub-patcher. 
+ 
 ![delay](https://cloud.githubusercontent.com/assets/11963116/7724886/6b020786-feed-11e4-948d-7d4f8fbeadc2.png)
+
+The panner sub-patcher places the tree in a random position within the stereo field. Visual confirmation is passed out to meters and a slider, although the slider can be moved, it does not change the pan parameters. (it might be better to disable the ability to move the slider in future versions).
+
+![panner](https://cloud.githubusercontent.com/assets/11963116/7724890/6b0d7710-feed-11e4-8241-f91556285e6c.png)
+
+The filter sub-patcher has a 50% chance of being routed into circuit and uses the SVF object to randomly apply a low pass filter, with cutoff and resonance being generated again, in a random manner. 
 ![filter](https://cloud.githubusercontent.com/assets/11963116/7724887/6b09e06e-feed-11e4-91a2-f9d5589e0c8e.png)
 
-![overview](https://cloud.githubusercontent.com/assets/11963116/7724888/6b0a8366-feed-11e4-9444-4e17506f568b.png)
+The image below shows the interconnections between the modules described above.
+
 ![overview in edit](https://cloud.githubusercontent.com/assets/11963116/7724891/6b0d8f2a-feed-11e4-9569-1c4927224d35.png)
-![panner](https://cloud.githubusercontent.com/assets/11963116/7724890/6b0d7710-feed-11e4-8241-f91556285e6c.png)
+
+
+![overview](https://cloud.githubusercontent.com/assets/11963116/7724888/6b0a8366-feed-11e4-9444-4e17506f568b.png)
+
+
 
 ![trees](https://cloud.githubusercontent.com/assets/11963116/7724894/6b1c2d8c-feed-11e4-89f7-c920425bb195.png)
 ![user controls](https://cloud.githubusercontent.com/assets/11963116/7724893/6b1bd3fa-feed-11e4-915f-8cb69abaa939.png)
