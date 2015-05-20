@@ -1,3 +1,22 @@
 The heart of the patch is the Branch Production.  This is where most of the process takes place and the abstraction is repeated multiple times to produce the overall tree.
 
 The initial starting point required a single sine oscillator to produce a seed frequency.  This seed would then be taken and added to, by up to four more oscillators in each branch production patch.  Various ways of introducing randomness were implemented.  A simple decide object gives a 50% chance of a frequency component being added to the input frequency. If selected, the branch produces a random multiplier for the additional frequencies.  The branches are combined with the seed to produce the complex branch tone.  There is also a 50% chance of a tremolo type effect being added. The default growth time is set at 4 seconds but this can be overridden by user input.
+
+![branch production](https://cloud.githubusercontent.com/assets/11963116/7724885/6aed4918-feed-11e4-944c-4dc35339a113.png)
+
+As more branches are added it is necessary to reduce the previous branch gain and a separate abstraction carries out this function.  The amount of gain reduction may be set by the user within sensible extremes. The gain reducer also reduces the output to zero at the end of the tree's life, before resetting the parent branch oscillator to zero and lifting the gain to 0db in preparation for the next cycle. 
+
+![gain reducer](https://cloud.githubusercontent.com/assets/11963116/7724889/6b0b1772-feed-11e4-8fac-16df679e5632.png)
+
+The tree reset module 
+
+
+![delay](https://cloud.githubusercontent.com/assets/11963116/7724886/6b020786-feed-11e4-948d-7d4f8fbeadc2.png)
+![filter](https://cloud.githubusercontent.com/assets/11963116/7724887/6b09e06e-feed-11e4-91a2-f9d5589e0c8e.png)
+
+![overview](https://cloud.githubusercontent.com/assets/11963116/7724888/6b0a8366-feed-11e4-9444-4e17506f568b.png)
+![overview in edit](https://cloud.githubusercontent.com/assets/11963116/7724891/6b0d8f2a-feed-11e4-9569-1c4927224d35.png)
+![panner](https://cloud.githubusercontent.com/assets/11963116/7724890/6b0d7710-feed-11e4-8241-f91556285e6c.png)
+![tree structure](https://cloud.githubusercontent.com/assets/11963116/7724892/6b1707d0-feed-11e4-9f4d-add0e1d99525.png)
+![trees](https://cloud.githubusercontent.com/assets/11963116/7724894/6b1c2d8c-feed-11e4-89f7-c920425bb195.png)
+![user controls](https://cloud.githubusercontent.com/assets/11963116/7724893/6b1bd3fa-feed-11e4-915f-8cb69abaa939.png)
