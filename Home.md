@@ -4,4 +4,4 @@ This patcher is based on generative systems such as fractals and in particular, 
 
 In order to provide variation to the sound, it was necessary to introduce elements of randomness.  Stochastic processes were researched and applied in the construction of the various modules within the patcher.
 
-ArborAudio has been designed to be modular in construction, this allows for expansion of the system in many ways, for example, additional trees may be aded simply by replication of he Tree abstraction.  Similarly, additional branches could be added to the tree module in the same manner. 
+ArborAudio has been designed to be modular in construction, this allows for expansion of the system in many ways, for example, additional trees may be aded simply by replication of the Tree abstraction.  Similarly, additional branches could be added to the tree module in the same manner. 
