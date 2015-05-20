@@ -4,7 +4,7 @@ The initial starting point required a single sine oscillator to produce a seed f
 
 ![branch production](https://cloud.githubusercontent.com/assets/11963116/7724885/6aed4918-feed-11e4-944c-4dc35339a113.png)
 
-As more branches are added it is necessary to reduce the previous branch gain so that output gain is kept relatively uniform. A separate abstraction was built to carry out this function.  The amount of gain reduction may be set by the user within sensible extremes. The gain reducer also reduces the output to zero at the end of the tree's life, before resetting the parent branch oscillator to zero and lifting the gain to 0db in preparation for the next cycle. 
+As more branches are added it is necessary to reduce the previous branch gain so that output gain is kept relatively uniform. A separate abstraction was built to carry out this function.  The amount of gain reduction may be set by the user within sensible extremes. The gain reducer also reduces the output to zero at the end of the tree's life, before resetting the parent branch oscillators to zero and lifting the gain to 0db in preparation for the next cycle. 
 
 ![gain reducer](https://cloud.githubusercontent.com/assets/11963116/7724889/6b0b1772-feed-11e4-8fac-16df679e5632.png)
 
