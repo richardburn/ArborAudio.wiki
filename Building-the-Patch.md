@@ -19,7 +19,7 @@ The three modules described above are incorporated into the tree module. The num
 The main patcher connections are shown below
 ![overview in edit](https://cloud.githubusercontent.com/assets/11963116/7724891/6b0d8f2a-feed-11e4-9569-1c4927224d35.png)
 
-A random delay between tree start times, would introduce some interest and help listeners distinguish between separate tree objects and is implemented in the tree gap sub-patcher. 
+A random delay between tree start times, would introduce some interest and help listeners distinguish between separate tree objects. 
  
 ![delay](https://cloud.githubusercontent.com/assets/11963116/7724886/6b020786-feed-11e4-948d-7d4f8fbeadc2.png)
 
