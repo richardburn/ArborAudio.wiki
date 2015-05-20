@@ -8,7 +8,7 @@ As more branches are added it is necessary to reduce the previous branch gain so
 
 ![gain reducer](https://cloud.githubusercontent.com/assets/11963116/7724889/6b0b1772-feed-11e4-8fac-16df679e5632.png)
 
-The tree reset module takes the dying trees frequency and reduces it to a lower frequency to seed the next tree.  This frequency is clipped to between 70 and 300hz to ensure the new seed is in a sensible range. The reduction factor (*0.0322) in this object took time to get right; too low and the new seed would always be 70 and too high resulted in the seed always set to 300.
+The tree reset module takes the dying tree's frequency and reduces it to a lower frequency to seed the next tree.  This frequency is clipped to between 70 and 300hz to ensure the new seed is in a sensible range. The reduction factor (*0.0322) in this object took time to get right; too low and the new seed would always be 70 and too high resulted in the seed always set to 300.
  
 ![tree reset](https://cloud.githubusercontent.com/assets/11963116/7725279/fef9a3ec-fef0-11e4-8e9b-9d5e93a70d03.png)
 
