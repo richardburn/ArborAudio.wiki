@@ -1,4 +1,4 @@
-The heart of the patch is the Branch Production.  This is where most of the process takes place and the abstraction is repeated multiple times to produce the overall tree.
+The heart of the patch is the Branch Production module.  This is where most of the process takes place and the abstraction is repeated multiple times to produce the overall tree.
 
 The initial starting point required a single sine oscillator to produce a seed frequency.  This seed would then be taken and added to, by up to four more oscillators in each branch production patch.  Various ways of introducing randomness were implemented.  A simple decide object gives a 50% chance of a frequency component being added to the input frequency. If selected, the branch produces a random multiplier for the additional frequencies.  The branches are combined with the seed to produce the complex branch tone.  There is also a 50% chance of a tremolo type effect being added. The default growth time is set at 4 seconds but this can be overridden by user input.
 
