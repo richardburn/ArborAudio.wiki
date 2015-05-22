@@ -12,7 +12,7 @@ The tree reset module takes the dying tree's frequency and reduces it to a lower
  
 ![tree reset](https://cloud.githubusercontent.com/assets/11963116/7725279/fef9a3ec-fef0-11e4-8e9b-9d5e93a70d03.png)
 
-The three modules described above are incorporated into the tree module. The number of iterations is not critical, however, eight branches seemed to give a pleasing result. The self contained tree module could then be incorporated into the larger structure that would deal with audio processing.
+The three modules described above are incorporated into the tree module. The number of iterations (levels of recursion) is not critical, however, eight branches seemed to give a pleasing result. The self contained tree module could then be incorporated into the larger structure that would deal with audio processing.
 
 ![tree structure](https://cloud.githubusercontent.com/assets/11963116/7724892/6b1707d0-feed-11e4-9f4d-add0e1d99525.png)
 
